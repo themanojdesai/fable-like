@@ -1,0 +1,4 @@
+# Personal extraction output — never publish
+personal/
+
+.DS_Store
